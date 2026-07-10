@@ -13,10 +13,10 @@ Inspirado en la palabra *"ditsö"*, que significa **semilla** en el lenguaje bri
 En el área de consultoría e ingeniería, este espacio organiza el desarrollo de aplicaciones **Fiori, MDK y CAP** sobre el ecosistema SAP para nuestros clientes.
 
 ### Misión
-Ofrecer al mercado de empresas costarricenses un software eficiente y rentable que satisfaga las necesidades de nuestros clientes, impulsando así su crecimiento y éxito empresarial.
+Ofrecer al mercado de empresas locales e internacionales un software eficiente y rentable que satisfaga las necesidades de nuestros clientes, impulsando así su crecimiento y éxito empresarial.
 
 ### Visión
-Posicionarnos como la opción líder de ERP en el mercado costarricense, reconocidos por nuestra excelencia en la entrega de soluciones empresariales innovadoras y orientadas al cliente.
+Posicionarnos como la opción líder de ERP en el mercado internacional, reconocidos por nuestra excelencia en la entrega de soluciones empresariales innovadoras y orientadas al cliente.
 
 ### Nuestros valores
 
