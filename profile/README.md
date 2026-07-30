@@ -55,14 +55,6 @@ Cada cliente tiene su propio **team** dentro de la organización, con acceso ais
 
 Además, cada repo lleva **topics** con la función de negocio (ej. `gestion-almacen`, `hojas-proceso-reproceso`) para facilitar la búsqueda sin depender del nombre técnico.
 
-## 🗂️ Índice de clientes
-
-| Cliente | Team | Repositorios |
-|---|---|---|
-| QDL | [`QDL`](https://github.com/orgs/DITSOCR/teams/qdl) | [Front](https://github.com/orgs/DITSOCR/teams/qdl-front-repositories/repositories) · [Back](https://github.com/orgs/DITSOCR/teams/qdl-back-repositories/repositories) |
-
-_Este índice se actualiza conforme se incorporan nuevos clientes._
-
 ## 🔐 Autenticación en GitHub
 
 GitHub ya no acepta contraseña simple por HTTPS para git. Usa uno de estos métodos:
